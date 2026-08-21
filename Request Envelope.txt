@@ -1,0 +1,42 @@
+{
+  "emailSubject": "Please sign your onboarding contract",
+  "status": "sent",
+  "documents": [
+    {
+      "documentId": "1",
+      "name": "Contract.pdf",
+      "fileExtension": "pdf",
+      "remoteUrl": "https://amazonaws.com"
+    }
+  ],
+  "recipients": {
+    "signers": [
+      {
+        "email": "signer-email@example.com",
+        "name": "Alex Tester",
+        "recipientId": "1",
+        "routingOrder": "1",
+        "tabs": {
+          "signHereTabs": [
+            {
+              "anchorString": "/SignHere/",
+              "anchorUnits": "pixels",
+              "anchorXOffset": "20",
+              "anchorYOffset": "10"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "customFields": {
+    "textCustomFields": [
+      {
+        "name": "ExternalSystemKey",
+        "required": "false",
+        "show": "false",
+        "value": "CUST-98765"
+      }
+    ]
+  }
+}
